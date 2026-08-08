@@ -1,9 +1,9 @@
 # Build outputs (Binaries)
-**/bin/
-**/obj/
+**/bin/*
+**/obj/*
 
 # Visual Studio Code settings
-**/.vscode/
+**/.vscode/*
 
 # Generated files
-**/Generated/
+**/Generated/*
