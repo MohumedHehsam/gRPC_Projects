@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\WebApiClient.csproj": {}
+    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\WebApiClient.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\WebApiClient.csproj": {
+    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\WebApiClient.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\WebApiClient.csproj",
+        "projectUniqueName": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\WebApiClient.csproj",
         "projectName": "WebApiClient",
-        "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\WebApiClient.csproj",
+        "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\WebApiClient.csproj",
         "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\obj\\",
+        "outputPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Mohamed\\AppData\\Roaming\\NuGet\\NuGet.Config"

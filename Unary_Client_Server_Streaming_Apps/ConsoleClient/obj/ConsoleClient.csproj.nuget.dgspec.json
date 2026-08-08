@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Mohamed\\Desktop\\GRPC\\ConsoleClient\\ConsoleClient.csproj": {}
+    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\ConsoleClient\\ConsoleClient.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Mohamed\\Desktop\\GRPC\\ConsoleClient\\ConsoleClient.csproj": {
+    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\ConsoleClient\\ConsoleClient.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Mohamed\\Desktop\\GRPC\\ConsoleClient\\ConsoleClient.csproj",
+        "projectUniqueName": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\ConsoleClient\\ConsoleClient.csproj",
         "projectName": "ConsoleClient",
-        "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\ConsoleClient\\ConsoleClient.csproj",
+        "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\ConsoleClient\\ConsoleClient.csproj",
         "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\ConsoleClient\\obj\\",
+        "outputPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\ConsoleClient\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Mohamed\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "HcS5ny78+Jw=",
+  "dgSpecHash": "5suevFeVD6E=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\WebApiClient.csproj",
+  "projectFilePath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\WebApiClient.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Mohamed\\.nuget\\packages\\google.protobuf\\3.35.1\\google.protobuf.3.35.1.nupkg.sha512",
     "C:\\Users\\Mohamed\\.nuget\\packages\\grpc.core.api\\2.83.0\\grpc.core.api.2.83.0.nupkg.sha512",
@@ -19,9 +19,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\WebApiClient.csproj",
+      "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\WebApiClient.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\WebApiClient\\WebApiClient.csproj",
+      "filePath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\WebApiClient\\WebApiClient.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"

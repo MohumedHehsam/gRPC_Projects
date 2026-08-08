@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Grpc1\\Grpc1.csproj": {}
+    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\Grpc1\\Grpc1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Grpc1\\Grpc1.csproj": {
+    "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\Grpc1\\Grpc1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Grpc1\\Grpc1.csproj",
+        "projectUniqueName": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\Grpc1\\Grpc1.csproj",
         "projectName": "Grpc1",
-        "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Grpc1\\Grpc1.csproj",
+        "projectPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\Grpc1\\Grpc1.csproj",
         "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Grpc1\\obj\\",
+        "outputPath": "C:\\Users\\Mohamed\\Desktop\\GRPC\\Unary_Client_Server_Streaming_Apps\\Grpc1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Mohamed\\AppData\\Roaming\\NuGet\\NuGet.Config"
