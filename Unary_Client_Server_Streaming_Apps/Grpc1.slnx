@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleClient/ConsoleClient.csproj" />
+  <Project Path="Grpc1/Grpc1.csproj" />
+  <Project Path="WebApiClient/WebApiClient.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package ServerStreaming;
+service RandomNumber {
+  rpc GetRandomNumber (GetRandomNumberRequest) returns  (stream GetRandomMessageResponse);
+}
+message GetRandomNumberRequest {
+  int32 min=1;
+  int32 max=2;
+  int32 count=3;
+}
+message GetRandomMessageResponse {
+  int32 value = 1;
+}
+
+

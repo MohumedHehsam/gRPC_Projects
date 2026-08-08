@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package BidirectionalStreaming;
+service Chat {
+  rpc SendMessage(stream Message) returns (stream Message);
+}
+message Message {
+  string sender = 1;
+  string msg = 2;
+
+}

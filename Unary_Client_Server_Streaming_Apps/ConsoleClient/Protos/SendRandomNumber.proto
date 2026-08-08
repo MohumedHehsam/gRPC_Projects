@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package ClientStreaming;
+service RandomNumber {
+  rpc SendRandomNumer(stream SnedRandomNumberRequest) returns  (SnedRandomNumberResponse);
+}
+message SnedRandomNumberRequest {
+  int32 val=1;
+}
+
+
+message SnedRandomNumberResponse {
+  int32 count = 1;
+  int32 sum =2;
+}
